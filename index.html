@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <!-- Fuente Poppins -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- Font Awesome -->
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        
+        <link rel="stylesheet" href="css/styles.css">
+        
+        </head>
+<body>
+
+<header>
+
+    <a href="index.html" class="logo">
+    🎓 Ruta Vocacional
+</a>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="pages/carreras.html">Carreras</a>
+        <a href="pages/universidades.html">Universidades</a>
+        <a href="pages/test.html">Realizar Test</a>
+    </nav>
+
+    <button id="modoOscuroBtn" class="modo-btn">
+        🌙
+    </button>
+
+</header>
+
+<section class="hero">
+
+<h1>Descubre tu futuro profesional</h1>
+
+<p>
+Realiza nuestro test vocacional y encuentra la carrera
+que mejor se adapta a tus habilidades e intereses.
+</p>
+
+<a href="pages/test.html" class="btn">
+    Comenzar Test
+</a>
+
+</section>
+
+<section class="areas">
+
+<h2>Áreas Profesionales</h2>
+
+<div class="cards">
+
+    <a href="pages/carrera.html?id=Educación" class="card-link">
+
+        <div class="card">
+            <h3>
+                <i class="fa-solid fa-graduation-cap"></i>
+                Educación
+                </h3>
+            <p>Formación y desarrollo del aprendizaje.</p>
+        </div>
+    
+    </a>
+
+    <a href="pages/carrera.html?id=Diseño" class="card-link">
+
+        <div class="card">
+            <h3>
+                <i class="fa-solid fa-palette"></i>
+                Diseño
+                </h3>
+<p>Creatividad, comunicación visual e innovación.</p>
+</div>
+</a>
+
+<a href="pages/carrera.html?id=Medicina" class="card-link">
+
+    <div class="card">
+        <h3>
+            <i class="fa-solid fa-user-doctor"></i>
+            Medicina
+            </h3>
+<p>Salud, bienestar y atención médica.</p>
+</div>
+</a>
+
+<a href="pages/carrera.html?id=Ingeniería" class="card-link">
+
+    <div class="card">
+        <h3>
+            <i class="fa-solid fa-gears"></i>
+            Ingeniería
+            </h3>
+<p>Resolución de problemas mediante tecnología.</p>
+</div>
+</a>
+
+<a href="pages/carrera.html?id=Computación" class="card-link">
+
+    <div class="card">
+        <h3>
+            <i class="fa-solid fa-laptop-code"></i>
+            Computación
+            </h3>
+<p>Software, datos e inteligencia artificial.</p>
+</div>
+</a>
+
+<a href="pages/carrera.html?id=Administración" class="card-link">
+
+    <div class="card">
+        <h3>
+            <i class="fa-solid fa-briefcase"></i>
+            Administración
+            </h3>
+<p>Gestión empresarial y liderazgo.</p>
+</div>
+</a>
+
+<a href="pages/carrera.html?id=Comunicación" class="card-link">
+
+    <div class="card">
+        <h3>
+            <i class="fa-solid fa-bullhorn"></i>
+            Comunicación
+            </h3>
+<p>Medios, marketing y relaciones públicas.</p>
+</div>
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Ruta Vocacional © 2026</p>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+<script>
+
+    const boton =
+    document.getElementById("modoOscuroBtn");
+    
+    if(localStorage.getItem("modo") === "oscuro"){
+        document.body.classList.add("dark");
+    }
+    
+    if(boton){
+    
+        boton.addEventListener("click", () => {
+    
+            document.body.classList.toggle("dark");
+    
+            if(document.body.classList.contains("dark")){
+                localStorage.setItem("modo","oscuro");
+            }else{
+                localStorage.setItem("modo","claro");
+            }
+    
+        });
+    
+    }
+    
+    </script>
+
+</body>
+</html>

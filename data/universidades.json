@@ -1,0 +1,98 @@
+[
+  {
+    "nombre": "Universidad Central de Venezuela",
+    "siglas": "UCV",
+    "tipo": "Pública",
+    "ciudad": "Caracas",
+    "carreras": ["Educación","Medicina","Ingeniería","Computación","Administración","Comunicación"],
+    "pagina": "http://www.ucv.ve/"
+  },
+  {
+    "nombre": "Universidad de Los Andes",
+    "siglas": "ULA",
+    "tipo": "Pública",
+    "ciudad": "Mérida",
+    "carreras": ["Educación","Medicina","Ingeniería"],
+    "pagina": "https://www.ula.ve"
+  },
+  {
+    "nombre": "Universidad Simón Bolívar",
+    "siglas": "USB",
+    "tipo": "Pública",
+    "ciudad": "Caracas",
+    "carreras": ["Ingeniería","Computación"],
+    "pagina": "http://www.usb.ve/"
+  },
+  {
+    "nombre": "Universidad del Zulia",
+    "siglas": "LUZ",
+    "tipo": "Pública",
+    "ciudad": "Maracaibo",
+    "carreras": ["Medicina"],
+    "pagina": "https://wde.secretarialuz.org/wde/index.html"
+  },
+  {
+    "nombre": "Universidad de Oriente",
+    "siglas": "UDO",
+    "tipo": "Pública",
+    "ciudad": "Cumaná",
+    "carreras": ["Educación","Medicina"],
+    "pagina": "https://www.udo.edu.ve"
+  },
+  {
+    "nombre": "Universidad Nacional Experimental Politécnica Antonio José de Sucre",
+    "siglas": "UNEXPO",
+    "tipo": "Pública",
+    "ciudad": "Barquisimeto",
+    "carreras": ["Ingeniería"],
+    "pagina": "https://www.unexpo.edu.ve"
+  },
+  {
+    "nombre": "Universidad Católica Andrés Bello",
+    "siglas": "UCAB",
+    "tipo": "Privada",
+    "ciudad": "Caracas",
+    "carreras": ["Diseño","Computación","Administración","Comunicación"],
+    "pagina": "https://www.ucab.edu.ve"
+  },
+  {
+    "nombre": "Universidad Metropolitana",
+    "siglas": "UNIMET",
+    "tipo": "Privada",
+    "ciudad": "Caracas",
+    "carreras": ["Computación","Administración"],
+    "pagina": "https://www.unimet.edu.ve"
+  },
+  {
+    "nombre": "Universidad José Antonio Páez",
+    "siglas": "UJAP",
+    "tipo": "Privada",
+    "ciudad": "Valencia",
+    "carreras": ["Diseño","Computación"],
+    "pagina": "https://www.ujap.edu.ve"
+  },
+  {
+    "nombre": "Universidad Santa María",
+    "siglas": "USM",
+    "tipo": "Privada",
+    "ciudad": "Caracas",
+    "carreras": ["Diseño","Administración","Comunicación"],
+    "pagina": "https://www.usm.edu.ve"
+  },
+  {
+    "nombre": "Universidad Arturo Michelena",
+    "siglas": "UAM",
+    "tipo": "Privada",
+    "ciudad": "Valencia",
+    "carreras": ["Comunicación"],
+    "pagina": "https://uam.edu.ve/"
+  },
+  {
+    "nombre": "Universidad José María Vargas",
+    "siglas": "UJMV",
+    "tipo": "Privada",
+    "ciudad": "Caracas",
+    "carreras": ["Administración"],
+    "pagina": "https://www.ujmv.edu/"
+  }
+]

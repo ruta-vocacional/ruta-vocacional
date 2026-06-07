@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Detalle Universidad</title>
+
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+.detalle{
+max-width:900px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.detalle h1{
+color:#6D28D9;
+}
+
+.tag{
+display:inline-block;
+background:#E9D5FF;
+padding:6px 12px;
+border-radius:20px;
+margin:5px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+    <a href="../index.html" class="logo">
+    🎓 Ruta Vocacional
+</a>
+
+<nav>
+    <a href="../index.html">Inicio</a>
+    <a href="pages/carreras.html">Carreras</a>
+    <a href="pages/universidades.html">Universidades</a>
+    <a href="pages/test.html">Realizar Test</a>
+</nav>
+
+<button id="modoOscuroBtn" class="modo-btn">
+    🌙
+    </button>
+
+</header>
+
+<div class="detalle" id="detalleUniversidad">
+
+<h1>Cargando universidad...</h1>
+
+</div>
+
+<script>
+
+async function cargarUniversidad(){
+
+const params =
+new URLSearchParams(window.location.search);
+
+const sigla =
+params.get("id");
+
+const respuesta =
+await fetch("../data/universidades.json");
+
+const universidades =
+await respuesta.json();
+
+const universidad =
+universidades.find(
+u => u.siglas.toLowerCase() === sigla.toLowerCase()
+);
+
+if(!universidad){
+
+document.getElementById(
+"detalleUniversidad"
+).innerHTML = "<h1>Universidad no encontrada</h1>";
+
+return;
+
+}
+
+document.getElementById(
+"detalleUniversidad"
+).innerHTML = `
+
+<h1>${universidad.nombre}</h1>
+
+<p><strong>Siglas:</strong> ${universidad.siglas}</p>
+
+<p><strong>Ciudad:</strong> ${universidad.ciudad}</p>
+
+<p><strong>Tipo:</strong> ${universidad.tipo}</p>
+
+<h3>Carreras relacionadas</h3>
+
+${universidad.carreras.map(c =>
+`<span class="tag">${c}</span>`
+).join("")}
+
+<br><br>
+
+<a
+    href="${universidad.pagina}"
+    target="_blank"
+    class="btn">
+
+    Visitar sitio web
+
+</a>
+
+`;
+
+}
+
+cargarUniversidad();
+
+</script>
+
+<script>
+
+    const boton =
+    document.getElementById("modoOscuroBtn");
+    
+    if(localStorage.getItem("modo") === "oscuro"){
+        document.body.classList.add("dark");
+    }
+    
+    if(boton){
+    
+        boton.addEventListener("click", () => {
+    
+            document.body.classList.toggle("dark");
+    
+            if(document.body.classList.contains("dark")){
+                localStorage.setItem("modo","oscuro");
+            }else{
+                localStorage.setItem("modo","claro");
+            }
+    
+        });
+    
+    }
+    
+    </script>
+
+</body>
+</html>

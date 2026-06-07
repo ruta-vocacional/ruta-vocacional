@@ -1,0 +1,165 @@
+[
+    {
+      "id": 1,
+      "nombre": "Educación",
+      "descripcion": "Se centra en la formación de profesionales capaces de guiar, planificar y evaluar los procesos de aprendizaje y enseñanza en diferentes etapas del desarrollo humano.",
+      "habilidades": [
+        "Comunicación",
+        "Empatía"
+      ],
+      "campoLaboral": [
+        "Docencia",
+        "Coordinación Académica",
+        "Orientación Educativa",
+        "Gestión Escolar",
+        "Formación Profesional"
+      ],
+      "universidades": [
+        "UPEL",
+        "UCV",
+        "ULA",
+        "UDO",
+        "UNESR"
+      ],
+      "imagen": "https://drive.google.com/thumbnail?id=12iO9Y33HlIcYG0TbThA8u4zAcSaQMrNM&sz=w1200"
+    },
+    {
+      "id": 2,
+      "nombre": "Diseño",
+      "descripcion": "Crea la identidad visual de marcas, páginas web, empaques y material publicitario digital o impreso.",
+      "habilidades": [
+        "Creatividad"
+      ],
+      "campoLaboral": [
+        "Diseño Gráfico",
+        "Branding",
+        "Publicidad",
+        "Diseño Web",
+        "Marketing Digital"
+      ],
+      "universidades": [
+        "UJAP",
+        "UCAB",
+        "UAH",
+        "USM"
+      ],
+      "imagen": "https://drive.google.com/thumbnail?id=1ZWHspH-s0WVCpqqzSMaL6A9icoZWKCDv&sz=w1200"
+    },
+    {
+      "id": 3,
+      "nombre": "Medicina",
+      "descripcion": "Dedicada a la prevención, diagnóstico y tratamiento de enfermedades humanas y al cuidado integral de la salud.",
+      "habilidades": [
+        "Empatía",
+        "Ciencias"
+      ],
+      "campoLaboral": [
+        "Hospitales",
+        "Clínicas",
+        "Centros de Salud",
+        "Investigación Médica",
+        "Salud Pública"
+      ],
+      "universidades": [
+        "UCV",
+        "ULA",
+        "LUZ",
+        "UDO",
+        "UNEFM"
+      ],
+      "imagen": "https://drive.google.com/thumbnail?id=1QmpMI6Mky_DjTzKwWLVpNPqa7d3h7fcn&sz=w1200"
+    },
+    {
+      "id": 4,
+      "nombre": "Ingeniería",
+      "descripcion": "Se encarga de crear software, aplicaciones móviles, estructuras tecnológicas y soluciones innovadoras para distintos sectores.",
+      "habilidades": [
+        "Lógica",
+        "Análisis"
+      ],
+      "campoLaboral": [
+        "Industria",
+        "Construcción",
+        "Energía",
+        "Manufactura",
+        "Proyectos Tecnológicos"
+      ],
+      "universidades": [
+        "USB",
+        "UCV",
+        "UNEXPO",
+        "UC",
+        "ULA"
+      ],
+      "imagen": "https://drive.google.com/thumbnail?id=16QJlTEckT7d7KGZZOVVzUx5jLeWzqev9&sz=w1200"
+    },
+    {
+      "id": 5,
+      "nombre": "Computación",
+      "descripcion": "Analiza grandes volúmenes de datos y desarrolla sistemas tecnológicos para resolver problemas y optimizar procesos.",
+      "habilidades": [
+        "Tecnología"
+      ],
+      "campoLaboral": [
+        "Desarrollo de Software",
+        "Inteligencia Artificial",
+        "Ciberseguridad",
+        "Bases de Datos",
+        "Desarrollo Web"
+      ],
+      "universidades": [
+        "USB",
+        "UCV",
+        "UCAB",
+        "UNIMET",
+        "UJAP"
+      ],
+      "imagen": "https://drive.google.com/thumbnail?id=1gQyKq0iRnmVxgykAVfA050jc0jBpm5Nk&sz=w1200"
+    },
+    {
+      "id": 6,
+      "nombre": "Administración",
+      "descripcion": "Planifica, organiza y dirige los recursos de una empresa para garantizar su crecimiento, eficiencia y sostenibilidad.",
+      "habilidades": [
+        "Liderazgo"
+      ],
+      "campoLaboral": [
+        "Empresas Privadas",
+        "Bancos",
+        "Recursos Humanos",
+        "Emprendimiento",
+        "Gerencia"
+      ],
+      "universidades": [
+        "UCV",
+        "UCAB",
+        "UNIMET",
+        "USM",
+        "UJMV"
+      ],
+      "imagen": "https://drive.google.com/thumbnail?id=1O4yWFgMzrGYnCPMksoT-SJumC4TibXhE&sz=w1200"
+    },
+    {
+      "id": 7,
+      "nombre": "Comunicación",
+      "descripcion": "Genera contenidos informativos, maneja relaciones públicas y produce material para medios tradicionales y digitales.",
+      "habilidades": [
+        "Expresión Oral"
+      ],
+      "campoLaboral": [
+        "Periodismo",
+        "Marketing",
+        "Relaciones Públicas",
+        "Medios Digitales",
+        "Producción Audiovisual"
+      ],
+      "universidades": [
+        "UCAB",
+        "UCV",
+        "USM",
+        "UAM",
+        "UBA"
+      ],
+      "imagen": "https://drive.google.com/thumbnail?id=16LvH3w9B21WefAZdq7mgWxjERL4K-x9u&sz=w1200"
+    }
+  ]
